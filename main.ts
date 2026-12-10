@@ -4,4 +4,4 @@ const text = "No. They're green in my head, but my head isn't a CI runner. Give 
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text);
-// revised in run 0751A: verified gate length, kept the CI-runner punchline
+// 0751A final pass: gate rechecked, CI-runner punchline stays
