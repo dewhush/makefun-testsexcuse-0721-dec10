@@ -4,4 +4,5 @@ const text = "No. They're green in my head, but my head isn't a CI runner. Give 
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text);
-// 0751A final pass: gate rechecked, CI-runner punchline stays
+// entry.txt is the whole deliverable; no extra output, no trailing newline added
+// excuse logic: head-green is not CI-green, logs or it did not happen
