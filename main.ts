@@ -4,4 +4,4 @@ const text = "No. They're green in my head, but my head isn't a CI runner. Give 
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text);
-// final line chosen after 3 iterations against the judge brief
+// revised in run 0751A: verified gate length, kept the CI-runner punchline
